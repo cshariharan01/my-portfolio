@@ -1,24 +1,21 @@
 import React, { useState } from 'react';
 import {
-  FaReact,
   FaGithub,
-  FaJava,
+  FaDatabase,
+  FaChartBar,
 } from 'react-icons/fa';
 import {
-  SiSpringboot,
-  SiTailwindcss,
-  SiMysql,
-  SiSpringsecurity,
+  SiPython,
+  SiApachespark,
   SiApachekafka,
-  SiDocker,
+  SiApacheairflow,
+  SiApachecassandra,
+  SiMysql,
   SiClickhouse,
-  SiJavascript,
-  SiPostman,
-  SiBootstrap,
-  SiHtml5,
-  SiAnthropic,
-  SiOpenai,
-  SiGooglegemini,
+  SiPostgresql,
+  SiDocker,
+  SiJenkins,
+  SiLinux,
 } from 'react-icons/si';
 import { TbSql } from 'react-icons/tb';
 
@@ -26,24 +23,21 @@ const TechBadgeToggle = () => {
   const [showList, setShowList] = useState(false);
 
   const techStack = [
-    { name: 'Java', icon: FaJava, color: '#f97316' },
-    { name: 'Spring Boot', icon: SiSpringboot, color: '#22c55e' },
-    { name: 'React.js', icon: FaReact, color: '#38bdf8' },
-    { name: 'Claude Code', icon: SiAnthropic, color: '#d97706' },
-    { name: 'OpenAI Codex', icon: SiOpenai, color: '#10a37f' },
-    { name: 'Google Stitch', icon: SiGooglegemini, color: '#4285f4' },
-    { name: 'Apache Kafka', icon: SiApachekafka, color: '#f43f5e' },
+    { name: 'Python', icon: SiPython, color: '#3776ab' },
+    { name: 'Apache Spark', icon: SiApachespark, color: '#e25a1c' },
+    { name: 'Apache Kafka', icon: SiApachekafka, color: '#e535ab' },
+    { name: 'Apache Airflow', icon: SiApacheairflow, color: '#017cee' },
+    { name: 'Apache Cassandra', icon: SiApachecassandra, color: '#1287b1' },
+    { name: 'SQL', icon: TbSql, color: '#00758f' },
     { name: 'MySQL', icon: SiMysql, color: '#0ea5e9' },
     { name: 'ClickHouse', icon: SiClickhouse, color: '#eab308' },
-    { name: 'Spring Security', icon: SiSpringsecurity, color: '#10b981' },
-    { name: 'JavaScript', icon: SiJavascript, color: '#facc15' },
-    { name: 'SQL', icon: TbSql, color: '#14b8a6' },
-    { name: 'Tailwind CSS', icon: SiTailwindcss, color: '#06b6d4' },
-    { name: 'Bootstrap', icon: SiBootstrap, color: '#a855f7' },
-    { name: 'Docker', icon: SiDocker, color: '#3b82f6' },
-    { name: 'Postman', icon: SiPostman, color: '#f97316' },
+    { name: 'PostgreSQL', icon: SiPostgresql, color: '#3b82f6' },
+    { name: 'Docker', icon: SiDocker, color: '#2496ed' },
+    { name: 'Power BI', icon: FaChartBar, color: '#f2c811' },
+    { name: 'Jenkins', icon: SiJenkins, color: '#ef4444' },
+    { name: 'Pentaho PDI', icon: FaDatabase, color: '#10b981' },
     { name: 'Git & GitHub', icon: FaGithub, color: '#94a3b8' },
-    { name: 'HTML5 & CSS3', icon: SiHtml5, color: '#ea580c' },
+    { name: 'Linux', icon: SiLinux, color: '#facc15' },
   ];
 
   return (

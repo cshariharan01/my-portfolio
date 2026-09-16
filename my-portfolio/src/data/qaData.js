@@ -1,214 +1,162 @@
 import React from 'react';
 import {
-  FaReact,
-  FaJava,
   FaGithub,
   FaGitAlt,
-  FaCode,
+  FaDatabase,
   FaProjectDiagram,
+  FaChartBar,
 } from 'react-icons/fa';
 import {
-  SiTailwindcss,
-  SiSpringboot,
-  SiHtml5,
-  SiCss3,
-  SiJavascript,
-  SiMysql,
+  SiPython,
   SiApachekafka,
+  SiApachespark,
+  SiApacheairflow,
+  SiApachecassandra,
   SiDocker,
-  SiPostman,
-  SiSpringsecurity,
-  SiBootstrap,
+  SiMysql,
   SiClickhouse,
-  SiEclipseide,
-  SiAnthropic,
-  SiOpenai,
-  SiGooglegemini,
-  SiGithubcopilot,
+  SiPostgresql,
+  SiJenkins,
+  SiLinux,
 } from 'react-icons/si';
-import { BsStars } from 'react-icons/bs';
-import { VscVscode } from 'react-icons/vsc';
 import { TbSql } from 'react-icons/tb';
 
 const qaData = [
   {
-    category: "AI & Developer Tools",
-    title: "AI-Powered Engineering",
-    description: "Proficient with next-generation AI developer tools for accelerated full-stack development, rapid prototyping, and automated code synthesis.",
-    skills: ["Claude Code", "OpenAI Codex", "Google Stitch", "GitHub Copilot", "Cursor"],
-    icons: [
-      { icon: SiAnthropic, color: '#D97706', title: 'Claude Code' },
-      { icon: SiOpenai, color: '#10A37F', title: 'OpenAI Codex' },
-      { icon: SiGooglegemini, color: '#4285F4', title: 'Google Stitch' },
-      { icon: SiGithubcopilot, color: '#818CF8', title: 'GitHub Copilot' },
-      { icon: BsStars, color: '#F59E0B', title: 'AI Engineering' }
-    ],
-  },
-  {
-    category: "Languages",
-    title: "Programming Languages",
-    description: "Strong foundation in object-oriented and web-standard languages for scalable distributed systems.",
-    skills: ["Java", "JavaScript", "SQL", "HTML5", "CSS3"],
-    icons: [
-      { icon: FaJava, color: '#E76F00', title: 'Java' },
-      { icon: SiJavascript, color: '#F7DF1E', title: 'JavaScript' },
-      { icon: TbSql, color: '#00758F', title: 'SQL' },
-      { icon: SiHtml5, color: '#E34F26', title: 'HTML5' },
-      { icon: SiCss3, color: '#1572B6', title: 'CSS3' },
-    ],
-  },
-  {
-    category: "Backend",
-    title: "Backend & Microservices",
-    description: "Enterprise backend architecture with Spring Boot, asynchronous Kafka streaming, and robust API design.",
+    category: "Data Engineering & Streaming",
+    title: "Data Streaming & Distributed Processing",
+    description: "Designing real-time and batch data pipelines using distributed streaming frameworks, message brokers, and workflow orchestrators.",
     skills: [
-      "Spring Boot",
-      "Spring Security",
-      "Spring JDBC",
-      "RESTful API Design",
-      "Microservices",
       "Apache Kafka",
-      "Docker"
+      "Apache Spark",
+      "PySpark",
+      "Apache Airflow",
+      "Change Data Capture (CDC)",
+      "Fault-Tolerant Streaming"
     ],
     icons: [
-      { icon: SiSpringboot, color: '#6DB33F', title: 'Spring Boot' },
-      { icon: SiSpringsecurity, color: '#6DB33F', title: 'Spring Security' },
-      { icon: SiApachekafka, color: '#FFFFFF', title: 'Apache Kafka' },
+      { icon: SiApachekafka, color: '#E535AB', title: 'Apache Kafka' },
+      { icon: SiApachespark, color: '#E25A1C', title: 'Apache Spark' },
+      { icon: SiApacheairflow, color: '#017CEE', title: 'Apache Airflow' },
+      {
+        icon: () => (
+          <span className="text-[10px] font-bold px-1.5 py-0.5 bg-gray-700 rounded text-sky-300 border border-gray-600">
+            PySpark
+          </span>
+        ),
+        color: '',
+        title: 'PySpark'
+      },
+      {
+        icon: () => (
+          <span className="text-[10px] font-bold px-1.5 py-0.5 bg-gray-700 rounded text-emerald-300 border border-gray-600">
+            CDC
+          </span>
+        ),
+        color: '',
+        title: 'Change Data Capture'
+      }
+    ],
+  },
+  {
+    category: "Languages & Querying",
+    title: "Programming & Query Languages",
+    description: "Strong foundation in data-centric programming, script automation, and advanced relational querying.",
+    skills: ["SQL", "Python", "Complex Stored Procedures", "Window Functions", "JSON Functions"],
+    icons: [
+      { icon: SiPython, color: '#3776AB', title: 'Python' },
+      { icon: TbSql, color: '#00758F', title: 'SQL' },
+      {
+        icon: () => (
+          <span className="text-[10px] font-bold px-1.5 py-0.5 bg-gray-700 rounded text-amber-300 border border-gray-600">
+            JSON Ops
+          </span>
+        ),
+        color: '',
+        title: 'MySQL JSON Functions'
+      }
+    ],
+  },
+  {
+    category: "Databases & Storage",
+    title: "Databases & Analytical Storage",
+    description: "Expertise in transactional RDBMS, high-speed analytical OLAP engines, and distributed NoSQL datastores.",
+    skills: [
+      "MySQL",
+      "ClickHouse (OLAP)",
+      "Apache Cassandra (NoSQL)",
+      "PostgreSQL",
+      "Query Optimization"
+    ],
+    icons: [
+      { icon: SiMysql, color: '#00758F', title: 'MySQL' },
+      { icon: SiClickhouse, color: '#FACC15', title: 'ClickHouse' },
+      { icon: SiApachecassandra, color: '#1287B1', title: 'Apache Cassandra' },
+      { icon: SiPostgresql, color: '#4169E1', title: 'PostgreSQL' },
+      { icon: FaDatabase, color: '#38BDF8', title: 'Data Modeling' }
+    ],
+  },
+  {
+    category: "ETL & BI Tools",
+    title: "ETL Pipelines & Business Intelligence",
+    description: "Building automated data extraction, transformation, and reporting systems for mission-critical enterprise decision making.",
+    skills: [
+      "Pentaho Data Integration (PDI / Kettle)",
+      "Pentaho Report Designer",
+      "Power BI",
+      "Automated Reporting",
+      "Data Modeling"
+    ],
+    icons: [
+      {
+        icon: () => (
+          <span className="text-[10px] font-bold px-1.5 py-0.5 bg-gray-700 rounded text-emerald-400 border border-gray-600">
+            Pentaho PDI
+          </span>
+        ),
+        color: '',
+        title: 'Pentaho Data Integration'
+      },
+      { icon: FaChartBar, color: '#F2C811', title: 'Power BI' },
+      {
+        icon: () => (
+          <span className="text-[10px] font-bold px-1.5 py-0.5 bg-gray-700 rounded text-cyan-300 border border-gray-600">
+            Reports
+          </span>
+        ),
+        color: '',
+        title: 'Pentaho Report Designer'
+      }
+    ],
+  },
+  {
+    category: "DevOps & Tools",
+    title: "Containerization, CI/CD & Tooling",
+    description: "Streamlining data pipelines with containerized environments, automated build pipelines, and version control.",
+    skills: ["Docker", "Docker Compose", "Jenkins", "Git", "GitHub", "Linux"],
+    icons: [
       { icon: SiDocker, color: '#2496ED', title: 'Docker' },
-      {
-        icon: () => (
-          <span className="text-[10px] font-bold px-1.5 py-0.5 bg-gray-700 rounded text-gray-200 border border-gray-600">
-            REST API
-          </span>
-        ),
-        color: '',
-        title: 'RESTful API Design'
-      },
-      {
-        icon: () => (
-          <span className="text-[10px] font-bold px-1.5 py-0.5 bg-gray-700 rounded text-gray-200 border border-gray-600">
-            Spring JDBC
-          </span>
-        ),
-        color: '',
-        title: 'Spring JDBC'
-      }
-    ],
-  },
-  {
-    category: "Frontend",
-    title: "Frontend Development",
-    description: "Modern, responsive, user-centric interfaces built with React.js, Tailwind CSS, and semantic layouts.",
-    skills: ["React.js", "Tailwind CSS", "Bootstrap", "HTML5", "CSS3"],
-    icons: [
-      { icon: FaReact, color: '#61DBFB', title: 'React.js' },
-      { icon: SiTailwindcss, color: '#38BDF8', title: 'Tailwind CSS' },
-      { icon: SiBootstrap, color: '#7952B3', title: 'Bootstrap' },
-      { icon: SiHtml5, color: '#E34F26', title: 'HTML5' },
-      { icon: SiCss3, color: '#1572B6', title: 'CSS3' }
-    ],
-  },
-  {
-    category: "Databases",
-    title: "Databases & OLAP",
-    description: "Relational persistence and ultra-fast analytical queries on high-volume datasets.",
-    skills: ["MySQL", "ClickHouse (OLAP / Columnar)"],
-    icons: [
-      { icon: SiMysql, color: '#38bdf8', title: 'MySQL' },
-      { icon: SiClickhouse, color: '#facc15', title: 'ClickHouse' },
-      {
-        icon: () => (
-          <span className="text-[10px] font-semibold px-1.5 py-0.5 bg-gray-800 border border-gray-600 rounded text-gray-300 font-mono">
-            OLAP
-          </span>
-        ),
-        color: '',
-        title: 'Columnar OLAP'
-      }
-    ],
-  },
-  {
-    category: "Reporting & Analytics",
-    title: "Reporting & Analytics",
-    description: "Automated business intelligence pipelines, large dataset analytics, and PDF/tabular report exports.",
-    skills: ["JasperReports", "ClickHouse Analytical Queries"],
-    icons: [
-      {
-        icon: () => (
-          <span className="text-[10px] font-semibold px-1.5 py-0.5 bg-gray-800 border border-gray-600 rounded text-gray-300 font-mono">
-            JasperReports
-          </span>
-        ),
-        color: '',
-        title: 'JasperReports'
-      },
-      { icon: SiClickhouse, color: '#facc15', title: 'ClickHouse Analytics' }
-    ],
-  },
-  {
-    category: "Security",
-    title: "Security & Access Control",
-    description: "Stateless token-based authentication, RBAC authorization, and audit trail enforcement.",
-    skills: ["Spring Security", "JWT Authentication", "Role-Based Access Control (RBAC)"],
-    icons: [
-      { icon: SiSpringsecurity, color: '#4ade80', title: 'Spring Security' },
-      {
-        icon: () => (
-          <span className="text-[10px] font-semibold px-1.5 py-0.5 bg-gray-800 border border-gray-600 rounded text-gray-300 font-mono">
-            JWT
-          </span>
-        ),
-        color: '',
-        title: 'JWT Authentication'
-      },
-      {
-        icon: () => (
-          <span className="text-[10px] font-semibold px-1.5 py-0.5 bg-gray-800 border border-gray-600 rounded text-gray-300 font-mono">
-            RBAC
-          </span>
-        ),
-        color: '',
-        title: 'Role-Based Access Control'
-      }
-    ],
-  },
-  {
-    category: "Tools",
-    title: "Tools & Environments",
-    description: "Industry-standard tooling for version control, API testing, and collaborative engineering.",
-    skills: ["Git", "GitHub", "Postman", "Eclipse", "VS Code"],
-    icons: [
-      { icon: FaGitAlt, color: '#fb923c', title: 'Git' },
-      { icon: FaGithub, color: '#f1f5f9', title: 'GitHub' },
-      { icon: SiPostman, color: '#fb923c', title: 'Postman' },
-      { icon: SiEclipseide, color: '#a78bfa', title: 'Eclipse' },
-      { icon: VscVscode, color: '#38bdf8', title: 'VS Code' }
+      { icon: SiJenkins, color: '#D24939', title: 'Jenkins' },
+      { icon: FaGitAlt, color: '#F05032', title: 'Git' },
+      { icon: FaGithub, color: '#F1F5F9', title: 'GitHub' },
+      { icon: SiLinux, color: '#FCC624', title: 'Linux' }
     ],
   },
   {
     category: "Concepts",
-    title: "Architecture & Engineering Concepts",
-    description: "Core computer science principles and modern distributed software architectures.",
+    title: "Data Engineering Architecture & Concepts",
+    description: "End-to-end data lifecycle management, stream processing paradigms, and reliability engineering.",
     skills: [
-      "Microservices Architecture",
-      "Event-Driven Architecture",
-      "OOP",
-      "SDLC",
-      "Data Structures & Algorithms",
-      "DBMS"
+      "CDC (Change Data Capture)",
+      "Batch & Real-Time Ingestion",
+      "Fault-Tolerant Checkpointing",
+      "NoSQL Keyspace Design",
+      "Performance Tuning",
+      "Data Integrity & Auditing"
     ],
     icons: [
-      { icon: FaProjectDiagram, color: '#38bdf8', title: 'Microservices & Event-Driven Architecture' },
-      { icon: FaCode, color: '#a78bfa', title: 'OOP & Algorithms' },
-      {
-        icon: () => (
-          <span className="text-[10px] font-semibold px-1.5 py-0.5 bg-gray-800 border border-gray-600 rounded text-gray-300 font-mono">
-            SDLC
-          </span>
-        ),
-        color: '',
-        title: 'SDLC'
-      }
+      { icon: FaProjectDiagram, color: '#38BDF8', title: 'Pipeline Architecture' },
+      { icon: FaDatabase, color: '#A78BFA', title: 'Distributed Systems' }
     ],
   }
 ];

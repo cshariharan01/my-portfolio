@@ -2,53 +2,78 @@
 
 const projectsData = [
   {
-    title: "Explore",
-    subtitle: "Data Migration Platform",
-    role: "Full Stack Developer",
-    period: "Jul 2025 – Present",
+    title: "Real-Time CDC Data Processing Pipeline",
+    subtitle: "Change Data Capture & Stream Analytics",
+    role: "Data Engineer",
+    period: "Production Project",
     metrics: [
-      { value: "1M+", label: "Records Streamed" },
-      { value: "60%", label: "Manual Effort Cut" },
-      { value: "35%", label: "Error Reduction" }
+      { value: "500+", label: "Daily Events Replicated" },
+      { value: "100%", label: "Real-Time Data Movement" },
+      { value: "0", label: "Manual Refresh Needed" }
     ],
     bullets: [
-      "Architected a high-performance data migration platform using Spring Boot and Apache Kafka for event-driven, asynchronous streaming, processing 1M+ records and cutting manual migration effort by 60%.",
-      "Implemented Spring JDBC with MySQL for optimized bulk data persistence and transaction management; enforced Role-Based Access Control (RBAC) with a full audit trail via Spring Security.",
-      "Delivered a responsive React.js and Tailwind CSS frontend for real-time migration monitoring, reducing operator errors by 35%."
+      "Engineered a CDC-based data pipeline to capture MySQL transactional changes and stream data through Apache Kafka, enabling reliable real-time data movement across analytical systems.",
+      "Developed Python-based ingestion services to process MySQL binlog events, handling INSERT, UPDATE, and DELETE operations for accurate incremental data replication.",
+      "Built Apache Spark processing workflows to validate, transform, and enrich CDC events before loading curated datasets into ClickHouse for downstream analytics.",
+      "Automated the replication of 500+ daily transactional events into ClickHouse, eliminating manual data refresh activities and enabling near real-time reporting and improved data availability."
     ],
     technologies: [
-      "Java",
-      "Spring Boot",
+      "Python",
       "Apache Kafka",
+      "Apache Spark",
       "MySQL",
-      "React.js",
-      "Tailwind CSS",
-      "Spring JDBC",
-      "Spring Security"
+      "ClickHouse",
+      "SQL",
+      "CDC"
     ]
   },
   {
-    title: "Reports",
-    subtitle: "Business Intelligence and Reporting Platform",
-    role: "Full Stack Developer",
-    period: "Feb 2026 – Present",
+    title: "Real-Time Data Streaming Pipeline",
+    subtitle: "High-Throughput Ingestion & Storage",
+    role: "Data Engineer",
+    period: "Streaming Architecture Project",
     metrics: [
-      { value: "100%", label: "Reporting Automated" },
-      { value: "40%", label: "Query Time Cut" },
-      { value: "3", label: "Departments Served" }
+      { value: "60+", label: "Records / Min Streamed" },
+      { value: "0%", label: "Data Loss via Checkpointing" },
+      { value: "24/7", label: "Automated Airflow DAGs" }
     ],
     bullets: [
-      "Built a business intelligence reporting system using JasperReports for automated PDF and tabular report generation, eliminating 100% of manual reporting effort across 3 departments.",
-      "Integrated ClickHouse (OLAP columnar database) for analytical queries on large datasets, cutting average report generation time by 40%.",
-      "Secured the platform with JWT-based authentication via Spring Security and built interactive dashboards using React.js and Spring Boot RESTful APIs for real-time business insights."
+      "Architected and led the development of a real-time data ingestion pipeline using Apache Kafka that continuously streams user data from a REST API, processing approximately 60+ records per minute through a dedicated Kafka topic.",
+      "Implemented Apache Airflow DAGs in Python to automate daily pipeline workflows, minimizing manual intervention and ensuring reliable data extraction and transformation.",
+      "Constructed a Spark Streaming application using PySpark to consume Kafka messages, validate schemas, and persist records to Apache Cassandra with zero data loss via fault-tolerant checkpointing.",
+      "Designed a NoSQL data model in Apache Cassandra with a custom keyspace and table schema to support high-throughput write operations, enabling efficient storage and retrieval of real-time streaming data."
     ],
     technologies: [
-      "Spring Boot",
-      "Spring Security",
-      "JWT",
-      "JasperReports",
-      "ClickHouse",
-      "React.js"
+      "Python",
+      "PySpark",
+      "Apache Kafka",
+      "Apache Airflow",
+      "Apache Cassandra",
+      "Docker",
+      "PostgreSQL"
+    ]
+  },
+  {
+    title: "Academic Performance Analytics Dashboard",
+    subtitle: "Awarded Best Final Year Project",
+    role: "BI & Data Analyst",
+    period: "Final Year Capstone",
+    metrics: [
+      { value: "6", label: "Departments Analyzed" },
+      { value: "3 Years", label: "Historical Records" },
+      { value: "#1", label: "Best Project Award" }
+    ],
+    bullets: [
+      "Engineered an interactive Power BI dashboard analyzing multidimensional academic performance across 6 engineering departments over 3 academic years.",
+      "Designed ETL data cleaning pipelines and dimensional models to aggregate examination, attendance, and departmental KPIs into unified dashboards.",
+      "Honored with the Best Final Year Project Award (2022) at AAA College for actionable reporting, data storytelling, and analytical rigour."
+    ],
+    technologies: [
+      "Power BI",
+      "SQL",
+      "ETL Pipelines",
+      "Data Modeling",
+      "Data Visualization"
     ]
   }
 ];
