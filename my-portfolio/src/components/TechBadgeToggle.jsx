@@ -6,13 +6,8 @@ import {
 } from 'react-icons/fa';
 import {
   SiPython,
-  SiApachespark,
-  SiApachekafka,
-  SiApacheairflow,
-  SiApachecassandra,
   SiMysql,
   SiClickhouse,
-  SiPostgresql,
   SiDocker,
   SiJenkins,
   SiLinux,
@@ -23,21 +18,17 @@ const TechBadgeToggle = () => {
   const [showList, setShowList] = useState(false);
 
   const techStack = [
-    { name: 'Python', icon: SiPython, color: '#3776ab' },
-    { name: 'Apache Spark', icon: SiApachespark, color: '#e25a1c' },
-    { name: 'Apache Kafka', icon: SiApachekafka, color: '#e535ab' },
-    { name: 'Apache Airflow', icon: SiApacheairflow, color: '#017cee' },
-    { name: 'Apache Cassandra', icon: SiApachecassandra, color: '#1287b1' },
-    { name: 'SQL', icon: TbSql, color: '#00758f' },
-    { name: 'MySQL', icon: SiMysql, color: '#0ea5e9' },
+    { name: 'MySQL 8.0', icon: SiMysql, color: '#0ea5e9' },
     { name: 'ClickHouse', icon: SiClickhouse, color: '#eab308' },
-    { name: 'PostgreSQL', icon: SiPostgresql, color: '#3b82f6' },
-    { name: 'Docker', icon: SiDocker, color: '#2496ed' },
-    { name: 'Power BI', icon: FaChartBar, color: '#f2c811' },
-    { name: 'Jenkins', icon: SiJenkins, color: '#ef4444' },
+    { name: 'SQL', icon: TbSql, color: '#00758f' },
+    { name: 'JasperReports', icon: FaChartBar, color: '#f2c811' },
     { name: 'Pentaho PDI', icon: FaDatabase, color: '#10b981' },
+    { name: 'Pentaho Report Designer', icon: FaChartBar, color: '#38bdf8' },
+    { name: 'Python', icon: SiPython, color: '#3776ab' },
+    { name: 'Docker', icon: SiDocker, color: '#2496ed' },
+    { name: 'Jenkins', icon: SiJenkins, color: '#ef4444' },
     { name: 'Git & GitHub', icon: FaGithub, color: '#94a3b8' },
-    { name: 'Linux', icon: SiLinux, color: '#facc15' },
+    { name: 'PowerShell / Bash', icon: SiLinux, color: '#facc15' },
   ];
 
   return (

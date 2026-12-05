@@ -10,7 +10,7 @@ const Footer = () => {
         <div>
           <p className="text-white font-semibold text-base">Hariharan Subramaniyan</p>
           <p className="text-xs text-gray-500 mt-0.5">
-            Data Engineer | Python · Apache Spark · Apache Kafka · Airflow
+            Database & Data Engineer | MySQL · ClickHouse · JasperReports · Pentaho PDI
           </p>
         </div>
 
