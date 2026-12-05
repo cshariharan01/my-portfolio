@@ -37,13 +37,13 @@ const Education = () => {
           </div>
         </div>
 
-        {/* Awards Card */}
+        {/* Awards & Certifications Card */}
         <div className="bg-gray-800 border border-gray-700 rounded-xl p-6 shadow-lg transition-all duration-300 hover:border-gray-600 flex flex-col justify-between">
           <div>
             <div className="flex items-center gap-2 mb-3">
               <FaTrophy className="text-amber-400 shrink-0" />
               <h3 className="text-lg font-bold text-white">
-                Awards & Recognition
+                Awards & Certifications
               </h3>
             </div>
 
@@ -52,10 +52,10 @@ const Education = () => {
                 <FaAward className="text-yellow-400 shrink-0 mt-0.5" />
                 <div>
                   <div className="font-semibold text-white">
-                    Best Final Year Project – 2022 (AAA College)
+                    ClickHouse Database Associate – ClickHouse Academy
                   </div>
                   <div className="text-gray-400 mt-0.5">
-                    Built a Power BI dashboard analyzing academic performance across 6 departments over 3 years.
+                    Learned ClickHouse fundamentals, including table design, data ingestion, and querying for analytical workloads.
                   </div>
                 </div>
               </div>
@@ -64,10 +64,10 @@ const Education = () => {
                 <FaAward className="text-blue-400 shrink-0 mt-0.5" />
                 <div>
                   <div className="font-semibold text-white">
-                    Institution Innovation Council – 2021
+                    Advanced SQL – Kaggle Learn
                   </div>
                   <div className="text-gray-400 mt-0.5">
-                    Awarded for excellence in the 'Design Thinking' workshop organized by the Institution Innovation Council.
+                    Practiced advanced SQL, including JOINs and UNIONs, analytic (window) functions, nested and repeated data, and writing efficient queries.
                   </div>
                 </div>
               </div>
@@ -75,7 +75,7 @@ const Education = () => {
           </div>
 
           <div className="mt-5 pt-4 border-t border-gray-700/60 text-xs text-gray-400 font-mono">
-            Certified Excellence & Recognition
+            Verified Technical Certifications
           </div>
         </div>
       </div>

@@ -18,18 +18,18 @@ import Projects from './Projects';
 import Education from './Education';
 import Footer from './Footer';
 
-const skillTabs = ['All', 'Streaming & Big Data', 'Languages & SQL', 'Databases', 'ETL & BI', 'DevOps & Tools'];
+const skillTabs = ['All', 'Databases', 'SQL & Development', 'Migration & Tuning', 'Reporting & ETL', 'Tools & Utilities'];
 
 const Header = () => {
   const [activeCategory, setActiveCategory] = useState('All');
 
   const filteredSkills = qaData.filter((item) => {
     if (activeCategory === 'All') return true;
-    if (activeCategory === 'Streaming & Big Data') return item.category.includes('Streaming') || item.category.includes('Concepts');
-    if (activeCategory === 'Languages & SQL') return item.category.includes('Languages');
     if (activeCategory === 'Databases') return item.category.includes('Databases');
-    if (activeCategory === 'ETL & BI') return item.category.includes('ETL');
-    if (activeCategory === 'DevOps & Tools') return item.category.includes('DevOps');
+    if (activeCategory === 'SQL & Development') return item.category.includes('SQL');
+    if (activeCategory === 'Migration & Tuning') return item.category.includes('Migration') || item.category.includes('Performance');
+    if (activeCategory === 'Reporting & ETL') return item.category.includes('Reporting');
+    if (activeCategory === 'Tools & Utilities') return item.category.includes('Tools');
     return true;
   });
 
@@ -52,12 +52,12 @@ const Header = () => {
           </div>
 
           <div className="role font-medium text-blue-400 text-lg md:text-xl mt-1 tracking-wide">
-            Data Engineer | Python · Apache Spark · Apache Kafka · Airflow
+            Database & Data Engineer | MySQL · ClickHouse · JasperReports · Pentaho PDI
           </div>
 
           {/* Professional Summary */}
           <div className='about mt-4 text-gray-300 leading-relaxed max-w-4xl text-sm md:text-base'>
-            Data Engineer with 3+ years of experience in ETL development, SQL optimization, and data processing solutions. Hands-on experience building batch and real-time data pipelines using Apache Spark, Apache Kafka, Apache Airflow, and Cassandra through data engineering projects and enterprise production implementations. Proven track record of accelerating query performance by 35%, automating mission-critical reporting, and engineering zero-loss distributed streaming architectures.
+            Database and Reporting Engineer with close to 4 years of professional experience specializing in MySQL database development, analytical database migration (MySQL to ClickHouse), reporting modernization (Pentaho to JasperReports), and production data support. Key contributor to offloading heavy analytical workloads from operational OLTP databases to ClickHouse by designing columnar schemas, DDLs, and aggregated reporting views. Experienced in data validation, ETL pipeline development using Pentaho PDI, query optimization using EXPLAIN plans, and production data fixes using MySQL JSON functions.
           </div>
 
           {/* Contact Details */}
