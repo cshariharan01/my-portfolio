@@ -18,18 +18,18 @@ import Projects from './Projects';
 import Education from './Education';
 import Footer from './Footer';
 
-const skillTabs = ['All', 'Streaming & Big Data', 'Languages & SQL', 'Databases', 'ETL & BI', 'DevOps & Tools'];
+const skillTabs = ['All', 'AI & Dev Tools', 'Backend', 'Frontend', 'Databases', 'Architecture'];
 
 const Header = () => {
   const [activeCategory, setActiveCategory] = useState('All');
 
   const filteredSkills = qaData.filter((item) => {
     if (activeCategory === 'All') return true;
-    if (activeCategory === 'Streaming & Big Data') return item.category.includes('Streaming') || item.category.includes('Concepts');
-    if (activeCategory === 'Languages & SQL') return item.category.includes('Languages');
-    if (activeCategory === 'Databases') return item.category.includes('Databases');
-    if (activeCategory === 'ETL & BI') return item.category.includes('ETL');
-    if (activeCategory === 'DevOps & Tools') return item.category.includes('DevOps');
+    if (activeCategory === 'AI & Dev Tools') return item.category.includes('AI') || item.category.includes('Tools');
+    if (activeCategory === 'Backend') return item.category.includes('Backend') || item.category.includes('Security');
+    if (activeCategory === 'Frontend') return item.category.includes('Frontend') || item.category.includes('Languages');
+    if (activeCategory === 'Databases') return item.category.includes('Databases') || item.category.includes('Reporting');
+    if (activeCategory === 'Architecture') return item.category.includes('Concepts');
     return true;
   });
 
@@ -42,22 +42,22 @@ const Header = () => {
           <div className='profile-img flex items-start justify-between'>
             <img
               src={profile}
-              alt="Hariharan Subramaniyan"
+              alt="Hariharasudhan M"
               className="w-36 h-36 md:w-44 md:h-44 object-cover rounded-full border-4 border-gray-800 shadow-xl"
             />
           </div>
 
           <div className="name text-3xl md:text-4xl font-bold font-sans mt-5 tracking-tight text-white">
-            Hariharan Subramaniyan
+            Hariharasudhan M
           </div>
 
           <div className="role font-medium text-blue-400 text-lg md:text-xl mt-1 tracking-wide">
-            Data Engineer | Python · Apache Spark · Apache Kafka · Airflow
+            Full Stack Developer | Java · Spring Boot · React.js
           </div>
 
           {/* Professional Summary */}
           <div className='about mt-4 text-gray-300 leading-relaxed max-w-4xl text-sm md:text-base'>
-            Data Engineer with 3+ years of experience in ETL development, SQL optimization, and data processing solutions. Hands-on experience building batch and real-time data pipelines using Apache Spark, Apache Kafka, Apache Airflow, and Cassandra through data engineering projects and enterprise production implementations. Proven track record of accelerating query performance by 35%, automating mission-critical reporting, and engineering zero-loss distributed streaming architectures.
+            Full Stack Developer specializing in Java, Spring Boot, and React.js, with experience delivering two production-grade enterprise applications end-to-end — from system design through deployment. Skilled in microservices, event-driven architecture with Apache Kafka, and secure RESTful API development using Spring Security and JWT. Comfortable working across the stack, including OLAP analytics with ClickHouse and responsive UI development with Tailwind CSS, with a track record of measurable performance and efficiency gains.
           </div>
 
           {/* Contact Details */}
@@ -69,15 +69,15 @@ const Header = () => {
 
             <div className="flex items-center gap-2">
               <FaPhoneAlt className="text-blue-400 shrink-0" />
-              <a href="tel:+916383827363" className="hover:text-blue-300 transition-colors">
-                +91-6383827363
+              <a href="tel:+919345293334" className="hover:text-blue-300 transition-colors">
+                +91-9345293334
               </a>
             </div>
 
             <div className="flex items-center gap-2">
               <FaEnvelope className="text-blue-400 shrink-0" />
-              <a href="mailto:cshariharan2001@gmail.com" className="text-blue-300 hover:underline">
-                cshariharan2001@gmail.com
+              <a href="mailto:hariharasudhan.magudeeswaran@gmail.com" className="text-blue-300 hover:underline">
+                hariharasudhan.magudeeswaran@gmail.com
               </a>
             </div>
           </div>
@@ -85,7 +85,7 @@ const Header = () => {
           {/* Call-to-Action Buttons */}
           <div className="cta-buttons mt-5 flex flex-wrap gap-3">
             <a
-              href="https://www.linkedin.com/in/cshariharan01"
+              href="https://www.linkedin.com/in/harie2712"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-4 rounded-md flex items-center gap-2 text-sm transition-colors shadow-sm"
@@ -95,7 +95,7 @@ const Header = () => {
             </a>
 
             <a
-              href="https://github.com/cshariharan01"
+              href="https://github.com/Hariee-Dev"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gray-800 hover:bg-gray-700 border border-gray-700 hover:border-gray-500 text-white font-medium py-2 px-4 rounded-md flex items-center gap-2 text-sm transition-colors shadow-sm"
@@ -106,7 +106,7 @@ const Header = () => {
 
             <a
               href={resumePdf}
-              download="Hariharan_Subramaniyan_Data_Engineer_Resume.pdf"
+              download="Hariharasudhan_M_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-gray-800 hover:bg-gray-700 border border-gray-700 hover:border-gray-500 text-gray-200 hover:text-white font-medium py-2 px-4 rounded-md text-sm transition-colors shadow-sm inline-flex items-center gap-2"
@@ -132,11 +132,10 @@ const Header = () => {
               <button
                 key={tab}
                 onClick={() => setActiveCategory(tab)}
-                className={`text-xs px-3.5 py-1.5 rounded-full font-medium transition-all duration-200 cursor-pointer ${
-                  activeCategory === tab
+                className={`text-xs px-3.5 py-1.5 rounded-full font-medium transition-all duration-200 cursor-pointer ${activeCategory === tab
                     ? 'bg-blue-600 text-white shadow-md shadow-blue-500/25 border border-blue-400'
                     : 'bg-gray-800/80 text-gray-300 hover:text-white hover:bg-gray-700/80 border border-gray-700/60'
-                }`}
+                  }`}
               >
                 {tab}
               </button>
